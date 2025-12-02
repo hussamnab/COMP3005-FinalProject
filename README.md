@@ -194,7 +194,6 @@ When prompted for description:
 
 =====================================================================
 
-Video Link: 
-
+Video Link: https://youtu.be/ytZnbN5I_A0
 
 
